@@ -49,13 +49,13 @@ Building production agentic systems, RAG pipelines, and evaluation harnesses for
     </a>
   </div>
 
-  
+  <!--
   <br/>
 
   <a href="https://gitshine.com/stats/Akshayredekar07">
     <img src="https://gitshine.com/card/Akshayredekar07" alt="Akshayredekar07's GitHub stats"/>
   </a>
- 
+  -->
 
 </div>
 
